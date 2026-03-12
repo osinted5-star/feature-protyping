@@ -1,0 +1,23 @@
+# Disk DescriptorFile
+version=1
+encoding="windows-1252"
+CID=fffffffe
+parentCID=ffffffff
+createType="monolithicFlat"
+
+# Extent description
+RW 468877312 FLAT "\\.\PhysicalDrive0" 0 partitionUUID \\?\scsi#disk&ven_wdc&prod_wds240g2g0a-00jh#4&196be683&0&010000#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}
+
+# The Disk Data Base 
+#DDB
+
+ddb.adapterType = "lsilogic"
+ddb.geometry.biosCylinders = "1024"
+ddb.geometry.biosHeads = "255"
+ddb.geometry.biosSectors = "63"
+ddb.geometry.cylinders = "16383"
+ddb.geometry.heads = "16"
+ddb.geometry.sectors = "63"
+ddb.longContentID = "a63f26f57fdaf71ed2f4188bfffffffe"
+ddb.uuid = "60 00 C2 9f c7 1e 72 25-82 34 3f c0 d1 75 40 ef"
+ddb.virtualHWVersion = "21"
